@@ -62,7 +62,7 @@ First Day Stuff
 * Make sure you have python working and can write a simple "Hello, world!" script
 * You should create a project Rosalind account 
 * [Enroll in the class](http://rosalind.info/classes/enroll/1ad6870d72/)
-* I'm working on getting the class officially registered, in the meantime, send your code solutions to me to check.
+* Try your first problem!
 
 ### Sept. 3
 ### Sept. 10
