@@ -44,3 +44,6 @@ Don't have Python on your computer yet? There are quite a few ways to get starte
 I will do my best to help you with this but in previous classes, we have struggled to get this to work on Windows OS machines.
 * [Anaconda home page](https://www.anaconda.com/)
 * [Anaconda download and documentation](https://www.anaconda.com/distribution/)
+
+
+[Python Intro Slides](https://drive.google.com/file/d/17Fj2-5tnKQKM7HIKiQdWJw2Y3yRaJ2mU/view?usp=sharing)
