@@ -6,7 +6,7 @@ Course Time: Fall 2019, Tuesdays 4:40 to 5:30
 
 Location: Ellington Plant Sciences 124
 
-For enrolled students, please read [the syllabus], which includes important information on grading.
+For enrolled students, please read [the syllabus](https://docs.google.com/document/d/1l1Pnxv_doWz8tkbJJ65w4a6pUUGcS9dQmbDtgKH4n4c/edit?usp=sharing), which includes important information on grading.
 
 ## Introduction
 This class is designed to provide a supportive time and space for developing your programming skills in Python. We will begin the semester with students at many different starting skill levels. The point is not for everyone to learn the same skills at the same pace. The point is for everyone to be improving and learning the skills they need.
