@@ -55,7 +55,20 @@ First Day Stuff
 * I'm working on getting the class registered, in the meantime, send your code solutions to me to check.
 * [Python Intro Slides](https://drive.google.com/file/d/17Fj2-5tnKQKM7HIKiQdWJw2Y3yRaJ2mU/view?usp=sharing)
 
-### Sept. 3rd
-### Sept. 3rd
+### Sept. 3
+### Sept. 10
+### Sept. 17
+### Sept. 24
 
+### Oct. 1
+### Oct. 8
+### Oct. 15
+### Oct. 22
+### Oct. 29
 
+### Nov. 5
+### Nov. 12
+### Nov. 19
+### Nov. 26
+
+### Dec. 3
