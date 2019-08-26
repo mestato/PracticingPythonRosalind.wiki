@@ -45,5 +45,13 @@ I will do my best to help you with this but in previous classes, we have struggl
 * [Anaconda home page](https://www.anaconda.com/)
 * [Anaconda download and documentation](https://www.anaconda.com/distribution/)
 
+## First Day Stuff
+* We will be using [Project Rosalind](http://rosalind.info/problems/locations/)
+* Example of solving a problem
+* You should create a project rosalind account 
+* I'm working on getting the class registered, in the meantime, send your code solutions to me to check.
+* [Python Intro Slides](https://drive.google.com/file/d/17Fj2-5tnKQKM7HIKiQdWJw2Y3yRaJ2mU/view?usp=sharing)
 
-[Python Intro Slides](https://drive.google.com/file/d/17Fj2-5tnKQKM7HIKiQdWJw2Y3yRaJ2mU/view?usp=sharing)
+
+
+
