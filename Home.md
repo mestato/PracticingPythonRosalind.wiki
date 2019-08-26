@@ -21,9 +21,26 @@ This class is designed to provide a supportive time and space for developing you
 ## Code of Conduct
 I value the participation of every member of this class and want everyone to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to other attendees throughout the course. To make clear what is expected, everyone taking part —instructors, enrolled students, and auditors—is required to conform to the [[Code of Conduct]]. Any concerns should be emailed directly to the instructor.
 
-## Book
+## Resources
 We don't have a required book, but these are all good references:
 * [Python for Biologists](https://pythonforbiologists.com/) - website with some useful tutorials for getting started
-* [Python for Biologists Book]https://www.amazon.com/Python-Biologists-complete-programming-beginners/dp/1492346136)
+* [Python for Biologists Book](https://www.amazon.com/Python-Biologists-complete-programming-beginners/dp/1492346136)
 * [Advanced Python for Biologists Book](https://www.amazon.com/Advanced-Python-Biologists-Martin-Jones/dp/1495244377/ref=pd_bxgy_14_img_2/134-9932883-8784739?_encoding=UTF8&pd_rd_i=1495244377&pd_rd_r=bc1be40f-2f43-4f8e-84d9-647260547ad2&pd_rd_w=HQmAg&pd_rd_wg=7YMBW&pf_rd_p=a2006322-0bc0-4db9-a08e-d168c18ce6f0&pf_rd_r=T7GQSAFB6NPZZB7Y4CXF&psc=1&refRID=T7GQSAFB6NPZZB7Y4CXF)
 * [Bioinformatics Algorithms Book](https://www.amazon.com/BIOINFORMATICS-ALGORITHMS-VOL-I-Phillip-Compeau/dp/0990374610/ref=sr_1_2?keywords=bioinformatics+algorithms&qid=1566842823&s=gateway&sr=8-2)
+
+## Python Set Up
+Don't have Python on your computer yet? There are quite a few ways to get started:
+
+### No environment manager (easier but less powerful)
+1. Install Python: Windows, Mac and Linux: https://www.python.org/
+2. Install a text editor:
+   * Windows: [Notepad++](https://notepad-plus-plus.org/)
+   * Mac: [BBEdit](https://www.barebones.com/products/bbedit/)
+3. Install a way to run the code
+   * Windows: Install gitbash and then [set up your environment](http://rockos.co.jp:3009/runestone/static/pip2/Installation/pythonInstall.html)
+   * Mac: You already have a program called Terminal that should work fine (its in Applications -> Utilities)
+
+### Anaconda (great for managing external packages, possibly more difficult)
+I will do my best to help you with this but in previous classes, we have struggled to get this to work on Windows OS machines.
+* [Anaconda home page](https://www.anaconda.com/)
+* [Anaconda download and documentation](https://www.anaconda.com/distribution/)
