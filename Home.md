@@ -65,6 +65,9 @@ First Day Stuff
 * Try your first problem!
 
 ### Sept. 3
+
+[[Rabbits and Recurrence Relations]] - Meg Staton
+
 ### Sept. 10
 ### Sept. 17
 ### Sept. 24
