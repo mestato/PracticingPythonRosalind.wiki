@@ -8,6 +8,8 @@ Location: Ellington Plant Sciences 124
 
 For enrolled students, please read [the syllabus](https://docs.google.com/document/d/1l1Pnxv_doWz8tkbJJ65w4a6pUUGcS9dQmbDtgKH4n4c/edit?usp=sharing), which includes important information on grading.
 
+_**Update 9/9/2019 **- we aren't going to post the answers on this page, just show them in class._
+
 ## Introduction
 This class is designed to provide a supportive time and space for developing your programming skills in Python. We will begin the semester with students at many different starting skill levels. The point is not for everyone to learn the same skills at the same pace. The point is for everyone to be improving and learning the skills they need.
 
@@ -69,18 +71,18 @@ First Day Stuff
 [[Rabbits and Recurrence Relations]] - Meg Staton
 
 ### Sept. 10
+
+Degree Array - Meg Staton
+
 ### Sept. 17
 ### Sept. 24
-
 ### Oct. 1
 ### Oct. 8
 ### Oct. 15
 ### Oct. 22
 ### Oct. 29
-
 ### Nov. 5
 ### Nov. 12
 ### Nov. 19
 ### Nov. 26
-
 ### Dec. 3
