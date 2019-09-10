@@ -78,13 +78,36 @@ Degree Array - Meg Staton
 
 ### Sept. 17
 ### Sept. 24
+
+Matt Huff
+
 ### Oct. 1
 ### Oct. 8
 ### Oct. 15
+
+Jiali Yu
+
 ### Oct. 22
+
+Rachel Swenie
+
 ### Oct. 29
+
+Beant Kapoor
+
 ### Nov. 5
+
+Aria Deluna
+
 ### Nov. 12
+
+Tracey Lee Peters
+
 ### Nov. 19
 ### Nov. 26
+
+Tim Yates
+
 ### Dec. 3
+
+Tejas Rao
