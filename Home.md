@@ -77,12 +77,21 @@ First Day Stuff
 Degree Array - Meg Staton
 
 ### Sept. 17
+
+Meg Staton
+
 ### Sept. 24
 
 Matt Huff
 
 ### Oct. 1
+
+Meg Staton
+
 ### Oct. 8
+
+No Presentation or class (room will be open for use)
+
 ### Oct. 15
 
 Jiali Yu
@@ -104,6 +113,9 @@ Aria Deluna
 Tracey Lee Peters
 
 ### Nov. 19
+
+Meg Staton
+
 ### Nov. 26
 
 Tim Yates
