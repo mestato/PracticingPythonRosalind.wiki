@@ -86,7 +86,7 @@ First Day Stuff
 
 ### Oct. 1
 
-Meg Staton
+Delaney Thurston
 
 ### Oct. 8
 
