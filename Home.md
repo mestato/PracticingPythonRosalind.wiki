@@ -74,15 +74,15 @@ First Day Stuff
 
 ### Sept. 10
 
-Degree Array - Meg Staton
+[Degree Array](http://rosalind.info/problems/deg/) - Meg Staton
 
 ### Sept. 17
 
-Meg Staton
+[Calculating GC Content](http://rosalind.info/problems/gc/) - Meg Staton
 
 ### Sept. 24
 
-Matt Huff
+[Dictionaries](http://rosalind.info/problems/ini6/) - Matt Huff
 
 ### Oct. 1
 
