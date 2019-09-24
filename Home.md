@@ -86,7 +86,7 @@ First Day Stuff
 
 ### Oct. 1
 
-Delaney Thurston
+[Translating DNA into RNA](http://rosalind.info/problems/prot/) - Delaney Thurston
 
 ### Oct. 8
 
