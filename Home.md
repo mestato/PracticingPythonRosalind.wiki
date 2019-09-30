@@ -94,7 +94,7 @@ No Presentation or class (room will be open for use)
 
 ### Oct. 15
 
-Jiali Yu
+[Longest Increasing Subsequence](http://rosalind.info/problems/lgis/) - Jiali Yu
 
 ### Oct. 22
 
