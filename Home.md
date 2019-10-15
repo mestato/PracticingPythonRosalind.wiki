@@ -103,6 +103,7 @@ No class
 ### Oct. 29
 
 Rachel Swenie - RNA Splicing
+
 Beant Kapoor - Finding a Motif in DNA
 
 ### Nov. 5
