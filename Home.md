@@ -98,11 +98,12 @@ No Presentation or class (room will be open for use)
 
 ### Oct. 22
 
-Rachel Swenie
+No class
 
 ### Oct. 29
 
-Beant Kapoor
+Rachel Swenie - RNA Splicing
+Beant Kapoor - Finding a Motif in DNA
 
 ### Nov. 5
 
