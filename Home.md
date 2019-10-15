@@ -114,11 +114,11 @@ Tracey Lee Peters
 
 ### Nov. 19
 
-Meg Staton
+Tim Yates
 
 ### Nov. 26
 
-Tim Yates
+Meg Staton
 
 ### Dec. 3
 
