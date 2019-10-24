@@ -104,7 +104,7 @@ No class
 
 Rachel Swenie - RNA Splicing
 
-Beant Kapoor - Finding a Motif in DNA
+Beant Kapoor - Calculating Protein Mass
 
 ### Nov. 5
 
