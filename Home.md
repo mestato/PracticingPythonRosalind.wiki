@@ -108,7 +108,7 @@ No class
 
 ### Nov. 5
 
-Aria Deluna
+[Calculating Protein Mass](http://rosalind.info/problems/prtm/) - Aria Deluna
 
 ### Nov. 12
 
