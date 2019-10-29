@@ -102,9 +102,9 @@ No class
 
 ### Oct. 29
 
-Rachel Swenie - [RNA Splicing](http://rosalind.info/problems/splc/)
+[RNA Splicing](http://rosalind.info/problems/splc/) - Rachel Swenie
 
-Beant Kapoor - [Calculating Protein Mass](http://rosalind.info/problems/prtm/)
+[Calculating Protein Mass](http://rosalind.info/problems/prtm/) - Beant Kapoor
 
 ### Nov. 5
 
