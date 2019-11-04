@@ -112,7 +112,7 @@ No class
 
 ### Nov. 12
 
-Tracey Lee Peters
+[Constructing a De Bruijn Graph](http://rosalind.info/problems/dbru/) - Tracey Lee Peters
 
 ### Nov. 19
 
