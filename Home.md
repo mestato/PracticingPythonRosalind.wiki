@@ -112,7 +112,7 @@ No class
 
 ### Nov. 12
 
-[Constructing a De Bruijn Graph](http://rosalind.info/problems/dbru/) - Tracey Lee Peters
+[Counting Point Mutations](http://rosalind.info/problems/hamm/) - Tracey Lee Peters
 
 ### Nov. 19
 
