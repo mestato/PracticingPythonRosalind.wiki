@@ -116,7 +116,8 @@ No class
 
 ### Nov. 19
 
-[Enumerating Gene Orders](http://rosalind.info/problems/perm/) - Tim Yates
+
+[Enumerating Oriented Gene Orderings](http://rosalind.info/problems/sign/)  - Tim Yates
 
 ### Nov. 26
 
