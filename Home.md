@@ -121,7 +121,7 @@ No class
 
 ### Nov. 26
 
-Meg Staton
+[Consensus and Profiles](http://rosalind.info/problems/cons/) - Meg Staton
 
 ### Dec. 3
 
