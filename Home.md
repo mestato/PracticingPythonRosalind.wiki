@@ -125,4 +125,4 @@ No class
 
 ### Dec. 3
 
-Tejas Rao
+[Finding a Shared Motif](http://rosalind.info/problems/lcsm/) - Tejas Rao
